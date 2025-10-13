@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Portfolio — Ton Nom</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+<div class="container">
+<h1>OUEDRAOGO Yacouba</h1>
+<p class="specialite">Développeur • Statisticien • Economist</p>
+<nav>
+<ul>
+<li><a href="#about">À propos</a></li>
+<li><a href="#projects">Projets</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+
+<main class="container">
+<section id="about" class="card">
+<h2>À propos</h2>
+<p>Bonjour je suis <strong>OUEDRAOGO Yacouba</strong>, développeur , 
+    statisticien basé à ouaga J'aime créer des applications web 
+    propres et accessibles et l'analyse de donnée me pationne.</p>
+</section>
+
+
+<section id="projects" class="card">
+<h2>Projets</h2>
+<div class="projects-grid" id="projectsGrid">
+<!-- Les projets seront insérés par script.js -->
+</div>
+</section>
+
+
+<section id="contact" class="card">
+<h2>Contact</h2>
+<form id="contactForm">
+<label>Nom <input type="text" name="name" required></label>
+<label>Email <input type="email" name="email" required></label>
+<label>Message <textarea name="message" required></textarea></label>
+<button type="submit">Envoyer</button>
+</form>
+<p id="formResult" aria-live="polite"></p>
+</section>
+</main>
+
+
+<footer class="site-footer">
+<div class="container">
+<p>© <span id="year"></span> ouedyacou — Portfolio</p>
+</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
